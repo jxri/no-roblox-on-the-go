@@ -1,0 +1,8 @@
+.DS_Store
+**/.DS_Store
+.build/
+.swiftpm/
+Package.resolved
+dist/
+*.dmg
+.vscode/
